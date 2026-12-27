@@ -2,7 +2,7 @@
 
 Fit simple least-squares slope and intercept with explicit degenerate-x rejection.
 
-Category: AI. Experimental educational software; AI assistance was used.
+Category: AI. 
 
 ## Run
 
