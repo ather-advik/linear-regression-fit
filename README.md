@@ -1,16 +1,27 @@
 # linear-regression-fit
 
-Fit simple least-squares slope and intercept with explicit degenerate-x rejection.
+Fit a straight line to paired samples with ordinary least squares.
 
-## Run
+## Python API
 
-`python -m unittest discover -s tests -v`
+```python
+from linear_regression_fit import solve
+slope, intercept = solve(x, y)
+```
 
-From the repository root in PowerShell, run:
+`x` and `y` are equal-length sequences with at least two observations. The function returns `(slope, intercept)` for `y = slope * x + intercept`. It raises `ValueError` when the x values have zero variance.
+
+```python
+from linear_regression_fit import solve
+slope, intercept = solve([1, 2, 3], [2, 4, 6])
+print(slope, intercept)  # 2.0 0.0
+```
+
+This fit is unweighted and does not include confidence intervals or outlier handling.
+
+## Tests
 
 ```powershell
 $env:PYTHONPATH = "src"
 py -m unittest discover -s tests -v
 ```
-
-Import the project-specific `solve` function from the package named in its source folder. The test file contains the verified reference input and expected result.
