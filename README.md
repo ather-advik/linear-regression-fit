@@ -2,8 +2,6 @@
 
 Fit simple least-squares slope and intercept with explicit degenerate-x rejection.
 
-Category: AI. 
-
 ## Run
 
 `python -m unittest discover -s tests -v`
